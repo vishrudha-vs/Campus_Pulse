@@ -1,0 +1,655 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #c7c2ca;
+    color: #137a9a;
+}
+
+/* NAVBAR */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: rgb(9, 9, 9);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 20px rgba(0, 0, 0, 0.04);
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 800;
+    color: #172044;
+}
+
+.logo span {
+    color: #1d0c8a;
+}
+
+nav {
+    display: flex;
+    gap: 32px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #555c76;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #6955e8;
+}
+
+.nav-button,
+.primary-button {
+    background: #6955e8;
+    color: white;
+    padding: 13px 23px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.nav-button:hover,
+.primary-button:hover {
+    background: #4935c5;
+    transform: translateY(-2px);
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 570px;
+    padding: 90px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    background: linear-gradient(120deg, #101a42, #332a79, #6955e8);
+    color: white;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.tagline {
+    color: #9c8cff;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 58px;
+    line-height: 1.15;
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+.hero h1 span,
+.section-heading h2 span,
+.about-section h2 span,
+.register-section h2 span {
+    color: #a99aff;
+}
+
+.hero-description {
+    max-width: 480px;
+    line-height: 1.8;
+    color: #d7d8f0;
+    margin-bottom: 35px;
+    font-size: 15px;
+}
+
+.primary-button {
+    display: inline-block;
+    background: white;
+    color: #4935c5;
+}
+
+.primary-button:hover {
+    background: #eeeaff;
+}
+
+.hero-card {
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(15px);
+    padding: 45px;
+    border-radius: 22px;
+    min-width: 280px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+}
+
+.pulse-icon {
+    font-size: 48px;
+    color: #c6baff;
+    margin-bottom: 20px;
+}
+
+.hero-card h2 {
+    font-size: 29px;
+    margin-bottom: 8px;
+}
+
+.hero-card .highlight {
+    color: #c1b4ff;
+}
+
+.hero-card p {
+    margin-top: 20px;
+    color: #dedafc;
+    font-size: 13px;
+}
+
+/* STATISTICS */
+
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 120px;
+    padding: 45px 10%;
+    background: white;
+    text-align: center;
+}
+
+.stats h2 {
+    color: #6955e8;
+    font-size: 34px;
+    margin-bottom: 8px;
+}
+
+.stats p {
+    color: #777e98;
+    font-size: 13px;
+}
+
+/* EVENTS */
+
+.events-section {
+    padding: 90px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-heading h2,
+.about-section h2,
+.register-section h2 {
+    font-size: 38px;
+    margin-bottom: 15px;
+    color: #172044;
+}
+
+.section-heading h2 span {
+    color: #6955e8;
+}
+
+.section-heading > p:last-child {
+    color: #777e98;
+    font-size: 14px;
+}
+
+.event-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.event-card {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    border: 1px solid #ecebfa;
+    box-shadow: 0 8px 30px rgba(45, 37, 100, 0.05);
+    transition: 0.3s;
+}
+
+.event-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(45, 37, 100, 0.12);
+}
+
+.event-number {
+    font-size: 36px;
+    font-weight: 800;
+    color: #e2ddff;
+    margin-bottom: 20px;
+}
+
+.event-type {
+    color: #6955e8;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+.event-card h3 {
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.event-card > p:not(.event-type) {
+    font-size: 13px;
+    color: #777e98;
+    line-height: 1.8;
+    min-height: 70px;
+}
+
+.event-details {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 25px 0;
+    font-size: 12px;
+    color: #555c76;
+}
+
+.event-button {
+    display: block;
+    text-align: center;
+    padding: 13px;
+    border-radius: 8px;
+    background: #f0edff;
+    color: #5943d0;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.event-button:hover {
+    background: #6955e8;
+    color: white;
+}
+
+/* ABOUT */
+
+.about-section {
+    background: #eeecff;
+    padding: 85px 15%;
+    text-align: center;
+}
+
+.about-section h2 span {
+    color: #8b295e;
+}
+
+.about-section > p:last-child {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.9;
+    color: #348b92;
+    font-size: 15px;
+}
+
+/* REGISTER */
+
+.register-section {
+    text-align: center;
+    padding: 85px 10%;
+    background: white;
+}
+
+.register-section h2 span {
+    color: #3480cc;
+}
+
+.register-section p {
+    color: #777e98;
+    margin-top: 15px;
+}
+
+.register-section .coming-soon {
+    color: #6955e8;
+    font-weight: 700;
+    margin-top: 25px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #101a42;
+    color: black;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer h2 {
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+footer p {
+    color: #c0c5df;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+    .hero {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .event-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stats {
+        gap: 50px;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+    .hero {
+        padding: 65px 7%;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .event-container {
+        grid-template-columns: 1fr;
+    }
+
+    .stats {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .section-heading h2,
+    .about-section h2,
+    .register-section h2 {
+        font-size: 29px;
+    }
+}
+/* =================================
+   CAMPUSPULSE - ELECTRIC BLUE THEME
+================================= */
+
+body {
+    background: #050816;
+    color: #ffffff;
+}
+
+/* NAVBAR */
+
+.navbar {
+    background: #080d1b;
+    border-bottom: 1px solid #14264a;
+}
+
+.logo {
+    color: #ffffff;
+}
+
+.logo span {
+    color: #008cff;
+}
+
+nav a {
+    color: #b7c5dc;
+}
+
+nav a:hover {
+    color: #00bfff;
+}
+
+.nav-button {
+    background: #0066ff;
+    color: white;
+    box-shadow: 0 0 15px rgba(0, 102, 255, 0.3);
+}
+
+/* HERO */
+
+.hero {
+    background: radial-gradient(
+        circle at 80% 30%,
+        #102e67,
+        #080d1b 45%,
+        #050816 85%
+    );
+}
+
+.hero h1 span {
+    color: #00bfff;
+    text-shadow: 0 0 20px rgba(0, 191, 255, 0.4);
+}
+
+.hero-description {
+    color: #b7c5dc;
+}
+
+.hero-card {
+    background: rgba(0, 102, 255, 0.08);
+    border: 1px solid #087bff;
+    box-shadow: 0 0 35px rgba(0, 102, 255, 0.15);
+}
+
+.hero-card .highlight {
+    color: #00bfff;
+}
+
+/* STATISTICS */
+
+.stats {
+    background: #080d1b;
+    border-top: 1px solid #14264a;
+    border-bottom: 1px solid #14264a;
+}
+
+.stats h2 {
+    color: #00aaff;
+}
+
+.stats p {
+    color: #a7b2c8;
+}
+
+/* EVENTS */
+
+.events-section {
+    background: #050816;
+}
+
+.section-heading h2 {
+    color: white;
+}
+
+.section-heading h2 span {
+    color: #00aaff;
+}
+
+.section-heading > p:last-child {
+    color: #a7b2c8;
+}
+
+.event-card {
+    background: #101827;
+    border: 1px solid #1c345b;
+    box-shadow: 0 5px 25px rgba(0, 102, 255, 0.08);
+}
+
+.event-card:hover {
+    border-color: #008cff;
+    box-shadow: 0 0 25px rgba(0, 140, 255, 0.2);
+}
+
+.event-number {
+    color: #173b70;
+}
+
+.event-type {
+    color: #00bfff;
+}
+
+.event-card h3 {
+    color: white;
+}
+
+.event-card > p:not(.event-type) {
+    color: #a7b2c8;
+}
+
+.event-details {
+    color: #c5d0e3;
+}
+
+.event-button {
+    background: #09234b;
+    color: #00bfff;
+}
+
+.event-button:hover {
+    background: #0066ff;
+    color: white;
+}
+
+/* ABOUT */
+
+.about-section {
+    background: #0b1425;
+    border-top: 1px solid #14264a;
+    border-bottom: 1px solid #14264a;
+}
+
+.about-section h2 {
+    color: white;
+}
+
+.about-section h2 span {
+    color: #00bfff;
+}
+
+.about-section > p:last-child {
+    color: #b7c5dc;
+}
+
+/* REGISTRATION */
+
+.register-section {
+    background: #050816;
+}
+
+.register-section h2 {
+    color: white;
+}
+
+.register-section h2 span {
+    color: #00bfff;
+}
+
+.register-section p {
+    color: #a7b2c8;
+}
+
+.registration-form {
+    max-width: 600px;
+    margin: 35px auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.registration-form input,
+.registration-form select {
+    width: 100%;
+    padding: 16px;
+    border-radius: 8px;
+    border: 1px solid #263b5d;
+    background: #101827;
+    color: white;
+    font-size: 14px;
+    outline: none;
+}
+
+.registration-form input:focus,
+.registration-form select:focus {
+    border-color: #008cff;
+    box-shadow: 0 0 12px rgba(0, 140, 255, 0.2);
+}
+
+.registration-form input::placeholder {
+    color: #8795ad;
+}
+
+.registration-form select option {
+    background: #101827;
+    color: white;
+}
+
+.registration-form button {
+    padding: 16px;
+    background: #0066ff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 0 20px rgba(0, 102, 255, 0.25);
+    transition: 0.3s;
+}
+
+.registration-form button:hover {
+    background: #008cff;
+    box-shadow: 0 0 25px rgba(0, 140, 255, 0.5);
+}
+
+/* FOOTER */
+
+footer {
+    background: #080d1b;
+    border-top: 1px solid #14264a;
+}
+
+footer h2 {
+    color: #00aaff;
+}
+
+footer p {
+    color: #a7b2c8;
+}
+footer {
+    color: white;
+}
